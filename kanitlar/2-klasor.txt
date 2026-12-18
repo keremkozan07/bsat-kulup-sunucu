@@ -1,0 +1,2 @@
+drwxrwxr-x 2 kerem kulup 4096 Dec 18 23:18 /srv/kulup
+kulup:x:1001:kerem
